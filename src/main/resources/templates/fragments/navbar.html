@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://thymeleaf.org"
+    xmlns:sec="http://thymeleaf.org/extras/spring-security">
+    <head>
+        <meta charset="UTF-8">
+
+        <title th:text="${pageTitle}">Navbar</title>
+        <!---- <script>
+        if (localStorage.getItem("app-theme") === "dark" || (!localStorage.getItem("app-theme") && window.matchMedia("(prefers-color-scheme: dark)").matches)) {
+        document.documentElement.setAttribute("data-theme", "dark");
+    }
+    </script>---->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+
+
+
+    </head>
+    <body>
+
+         <nav th:fragment="navbar"  class="navbar">
+                <a th:href="@{/}" id="nav-brand">ChrisEgbo.</a>
+
+                <div class="navlist ">
+                        <a th:href="@{/}" class="active">Home</a>
+                        <a th:href="@{/about}">About</a>
+                        <a th:href="@{/contact}">Contact</a>
+                        <a th:href="@{/certification}">Certification</a>
+                        <a th:href="@{/skills}">Skills</a>
+                        <a th:href="@{/service}">Service</a>
+                    <a sec:authorize="hasRole('USER')" th:href="@{/user/dashboard}" >Dashboard</a>
+                    <a  sec:authorize="hasRole('ADMIN')" th:href="@{/admin/dashboard}">Admin</a>
+                </div>
+                 <div class="navbug ">
+                        <span sec:authorize="!isAuthenticated()" class="navlog">
+                        <a th:href="@{/login}" >Login</a>
+                        <a th:href="@{/register}">Sign In</a>
+                        </span>
+                        <form sec:authorize="isAuthenticated()" th:action="@{/logout}" method="post" class="navlog">
+                         <button type="submit" class="btnlogout">Log Out</button>
+                        </form>
+                    </div>
+        </nav>
+<!----
+<nav th:fragment="navbar" style="background: #222; padding: 1rem; color: white; display: flex; justify-content: space-between;">
+    <div>
+        <a th:href="@{/}" style="color: white; margin-right: 15px;">Home</a>
+        <a th:href="@{/about}" style="color: white; margin-right: 15px;">About</a>
+        <a th:href="@{/services}" style="color: white; margin-right: 15px;">Services</a>
+
+        -- Role-Based Dashboard Links --
+        <a sec:authorize="hasRole('USER')" th:href="@{/user/dashboard}" style="color: #4caf50; margin-right: 15px;">User Dashboard</a>
+        <a sec:authorize="hasRole('ADMIN')" th:href="@{/admin/dashboard}" style="color: #ff9800; margin-right: 15px;">Admin Dashboard</a>
+    </div>
+
+    <div>
+        -- Shown when NOT logged in --
+        <span sec:authorize="!isAuthenticated()">
+            <a th:href="@{/login}" style="color: white; margin-right: 15px;">Login</a>
+            <a th:href="@{/register}" style="color: white;">Register</a>
+        </span>
+
+        -- Shown when logged in (POST form required for CSRF-safe logout) --
+        <form sec:authorize="isAuthenticated()" th:action="@{/logout}" method="post" style="display: inline;">
+            <span style="margin-right: 10px;">Hello, <strong sec:authentication="name"></strong></span>
+            <button type="submit" style="background: #e53935; color: white; border: none; padding: 5px 10px; cursor: pointer;">Logout</button>
+        </form>
+    </div>
+</nav>
+ ----->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.9.2/dist/umd/popper.min.js"
+            integrity="sha384-IQsoLXl5PILFhosVNubq5LC7Qb9DXgDA9i+tQ8Zj3iwWAwPtgFTxbJ8NT4GN1R8p"
+            crossorigin="anonymous"></script>
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.min.js"
+            integrity="sha384-cVKIPhGWiC2Al4u+LWgxfKTRIcfu0JTxR+EQDz/bgldoEyl4H0zUF0QKbrJ0EcQF"
+            crossorigin="anonymous"></script>
+        <script th:src="@{/js/main.js}"></script>
+    </body>
+</html>

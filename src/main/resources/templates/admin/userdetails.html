@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head><title> User Details</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+        <link rel="stylesheet" th:href="@{/css/style.css}">
+
+<body>
+    <!---------<div th:replace="~{fragments/navbar :: navbar}"></div> ---------->
+
+    <div class="usersdetail-container">
+        <h1> User Management</h1>
+
+        <form th:action="@{/logout}" method="post"  class="logoutbtn">
+            <button type="submit" class="btn btn-sm btn-danger">LogOut</button>
+        </form>
+
+
+
+        <!-- Status Messages -->
+        <p th:if="${param.roleUpdated}" class= "userdetails-error" >User role updated successfully.</p>
+        <p th:if="${param.deleted}" class= "userdetails-error" >User deleted successfully.</p>
+        <!-- Add this status message near the top of admin-dashboard.html -->
+        <p th:if="${param.updated}" class= "userdetails-error">User details updated successfully.</p>
+
+<!-- Add this Edit button inside the Actions <td> for each user
+    <a th:href="@{/admin/users/edit/{id}(id=${u.id})}"
+    style="background: #ff9800; color: white; padding: 5px 10px; text-decoration: none; border-radius: 3px;">
+    Edit / Reset Password
+    </a>
+    -->
+        <!-- Search & Filter Form -->
+        <form th:action="@{/admin/userdetails}" method="get" class="userdetails-form">
+            <input type="text" name="keyword" th:value="${keyword}"
+                placeholder="Search by name or email..."
+                class= "userdetails-input"  />
+
+            <select name="role" class="userdetails-select" >
+                <option value="">All Roles</option>
+                <option value="ROLE_USER" th:selected="${selectedRole == 'ROLE_USER'}">ROLE_USER</option>
+                <option value="ROLE_ADMIN" th:selected="${selectedRole == 'ROLE_ADMIN'}">ROLE_ADMIN</option>
+            </select>
+
+            <button type="submit" class="userdetails-button" >Search</button>
+
+            <a th:href="@{/admin/userdetails}" class="userdetails-anchor">Reset</a>
+        </form>
+
+        <!-- Inside <tbody> of your users table, add an empty-state check -->
+        <tr th:if="${#lists.isEmpty(users)}">
+            <td colspan="6" style="text-align: center; color: #666; padding: 20px;">
+                No users found matching your search criteria.
+            </td>
+        </tr>
+
+
+        <table class="userdetails-table">
+            <thead>
+                <tr>
+                    <th class="userdetails-head">ID</th>
+                    <th class="userdetails-head">Photo</th>
+                    <th class="userdetails-head">First Name</th>
+                    <th class="userdetails-head">Last Name</th>
+                    <th class="userdetails-head">Email</th>
+                    <th class="userdetails-head">Date Created</th>
+                    <th class="userdetails-head">Date Updated</th>
+                    <th class="userdetails-head">Role</th>
+                    <th class="userdetails-head">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr th:each="u : ${users}">
+                    <td th:text="${u.id}" class="userdetails-details">1</td>
+                    <td class="userdetails-details">
+
+                        <!-- Dynamic image from local disk
+                            <img th:if="${not #strings.isEmpty(u.profileImage)}"
+                                th:src="@{'/uploads/' + ${u.profileImage}}"
+                                alt="Profile Picture" width="50" height="50"
+                                class="rounded-circle object-fit-cover" />-->
+                        <!-- Dynamic image served from database-->
+
+                    <a th:href="@{/images/upload(userId=${u.id})}" title="Click to upload or change photo" style="display: inline-block;">
+                        <img th:if="${u.profileImage != null}"
+                            th:src="@{/images/{id}(id=${u.profileImage.id})}"
+                            alt="Profile Picture"
+                            class="usersimages" />
+
+
+                            <!-- Static fallback image-->
+
+                            <img th:unless="${u.profileImage != null}"
+                                th:src="@{/asset/pic/dummy.png}"
+                                alt="dummy Avatar"
+                                class="usersimages" />
+                    </a>
+                    </td>
+                    <td th:text="${u.firstName}" class="userdetails-details">Jane</td>
+                    <td th:text="${u.lastName}" class="userdetails-details">Doe</td>
+                    <td th:text="${u.email}" class="userdetails-details">jane@example.com</td>
+                    <td th:text="${#temporals.format(u.createdAt, 'dd-MM-yyyy')}" class="userdetails-details"></td>
+                    <td th:text="${#temporals.format(u.updatedAt, 'dd-MM-yyyy')}" class="userdetails-details"></td>
+                    <td th:text="${u.role}" class="userdetails-details">ROLE_USER</td>
+                    <td class="userdetails-details">
+                        <!-- Hide actions for the currently logged-in admin -->
+                        <span th:if="${u.email == currentAdminEmail}" style="color: gray; font-style: italic;">
+                            Current Account
+                        </span>
+
+                        <div th:if="${u.email != currentAdminEmail}" style="display: flex; gap: 8px; text-decoration: none;">
+                            <!-- Toggle Role Form -->
+
+                <button type="button" class="btn btn-sm btn-info"><a th:href="@{/admin/userprofile }"style=" text-decoration: none;" >User Profile</a></button>
+                <button type="button" class="btn btn-sm btn-info"><a th:href="@{/images/upload(userId=${u.id})}"style=" text-decoration: none;" >Upload Photo</a></button>
+                            <form th:action="@{/admin/users/toggle-role/{id}(id=${u.id})}" method="post">
+                                <button type="submit" class="btn-role"
+                                        th:text="${u.role == 'ROLE_ADMIN' ? 'Demote to User' : 'Promote to Admin'}">
+                                </button>
+                            </form>
+
+                            <!-- Delete User Form -->
+                            <form th:action="@{/admin/users/delete/{id}(id=${u.id})}" method="post"
+                                  onsubmit="return confirm('Are you sure you want to delete this user?');">
+                                <button type="submit" class="btn-delete">Delete</button>
+                            </form>
+                        </div>
+                    </td>
+                </tr>
+            </tbody>
+        </table>
+
+    </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script th:src="@{/js/main.js}"></script>
+</body>
+</html>

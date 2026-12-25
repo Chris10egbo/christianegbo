@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>About Us</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+</head>
+<body>
+    <main class="main-container">
+    <div th:replace="~{fragments/navbar :: navbar}"></div>
+
+       <header class="header-container">
+                <div class="flex-header">
+                    <span class="hero-subtitle">Software App | Web Development |
+                        Web App | Design | Data Analysis | Programming</span>
+
+                    <h1 class="hero-head">Hello! <span class="header-intro">
+                            Checkout my Professional skills page.</span></h1>
+
+                    <span id="clock"></span>
+
+                </div>
+            </header>
+       <section class="section-container">
+                <h1 class="page-title" id="about-title">My Professional skills</h1>
+
+                   <!---  <div class="about-image-col">-->
+
+
+        <img th:src="@{/asset/pic/profilem.jpeg}" alt="Chris Egbo" class="rounded-circle" id="about-pics" loading="lazy"  />
+
+
+
+            <div class="skills-container">
+                        <h2 class="section-heading skills-mt-2">Skills</h2>
+
+                            <div class="skill-card">
+
+                                    <h3 class="language languages-m-2">Languages</h3>
+
+                                    <div class="languages-card">
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/python-logo.png}" alt="python" class="pics">
+                                                <h4 class="section-card">python </h4>
+                                        </div>
+
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/javalogo.png}" alt="java">
+                                            <h4 class="section-card">Java</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/javascriptlogo.png}"  alt="javascript">
+                                            <h4 class="section-card">JS</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/sql2.webp}" alt="sgl" >
+                                            <h4 class="section-card">SQL</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/HtmL-logo.png }"alt="html">
+                                            <h4 class="section-card">HTML</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img  th:src="@{/asset/image/csslogo.png }" alt="css" >
+                                            <h4 class="section-card">CSS</h4>
+                                        </div>
+
+                                    </div>
+                            </div>
+                             <div class="skill-card">
+
+                                    <h3 class="language languages-m-2">Operating systems</h3>
+
+                                    <div class="languages-card">
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/windowos.webp }"  alt="web" >
+                                                <h4 class="section-card">window </h4>
+                                        </div>
+
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/macos.webp }" alt="web">
+                                        <h4 class="section-card">MacOS </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                           <img th:src="@{/asset/image/linux.webp }" alt="web">
+                                        <h4 class="section-card">Linux </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/appleios.webp }"alt="web">
+                                        <h4 class="section-card">IOS </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/android2.jpg}" alt="web">
+                                        <h4 class="section-card">Android </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img  th:src="@{/asset/image/csslogo.png }" alt="css" >
+                                            <h4 class="section-card">CSS</h4>
+                                        </div>
+
+                                    </div>
+                            </div>
+                            <div class="skill-card">
+
+                                    <h3 class="language languages-m-2">Web Development</h3>
+
+                                    <div class="languages-card">
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/flask.webp}" alt="flask">
+                                            <h4 class="section-card">flask </h4>
+                                        </div>
+
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/Javascriptlogo.png}" alt="web">
+                                            <h4 class="section-card">Javascript </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                           <img th:src="@{/asset/image/sql2.webp}" alt="web">
+                                        <h4 class="section-card">sql</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                        <img th:src="@{/asset/image/springboot.jpeg}">
+                                        <h4 class="section-card">SpringBoot</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/HtmL-logo.png }"alt="web">
+                                            <h4 class="section-card">HTML </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img  th:src="@{/asset/image/csslogo.png }" alt="css" >
+                                            <h4 class="section-card">CSS</h4>
+                                        </div>
+
+                                    </div>
+                            </div>
+                            <div class="skill-card">
+
+                                    <h3 class="language languages-m-2">Data Analysis</h3>
+
+                                    <div class="languages-card">
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/flask.webp}" alt="flask">
+                                            <h4 class="section-card">flask </h4>
+                                        </div>
+
+                                        <div class="card-items col">
+                                           <img th:src="@{/asset/image/sql2.webp}" alt="web">
+                                        <h4 class="section-card">sql</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                             <img th:src="@{/asset/image/panda.png}" alt="flask">
+                                            <h4 class="section-card">Panda</h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/excel.webp}" alt="flask">
+                                            <h4 class="section-card">Excel </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                                <img th:src="@{/asset/image/python-logo.png}"  alt="flask">
+                                            <h4 class="section-card">Python </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                        <img th:src="@{/asset/image/sqlite.webp}" alt="flask">
+                                        <h4 class="section-card">Sqlite3 </h4>
+                                        </div>
+                                        <div class="card-items col">
+                                            <img th:src="@{/asset/image/Javalogo.png}" alt="flask">
+                                            <h4 class="section-card">Java </h4>
+                                        </div>
+
+                                    </div>
+                        </div>
+             </div>
+
+        </section>
+    </main>
+     <div th:replace="~{fragments/footer :: footer}"></div>
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script th:src="@{/js/main.js}"></script>
+</body>
+</html>

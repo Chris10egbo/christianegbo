@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html xmlns:th="http://thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Employee & Department Manager</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+</head>
+<body>
+   <main class="main-container">
+        <div class="department-container">
+            <div class="header-bar">
+                <h1 class="department-text">Employee Directory</h1>
+                <a th:href="@{/employees/new}" class="btn btn-primary">+ Add Employee</a>
+                <a th:href="@{/user/dashboard}" class="btn btn-primary"> BackToDashboard</a>
+
+            </div>
+
+            <table class="employee-tableview">
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Full Name</th>
+                    <th>Email</th>
+                    <th>Created Time</th>
+                    <th>Role</th>
+                    <th>Department</th>
+                    <th>Actions</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:if="${#lists.isEmpty(employees)}">
+                    <td colspan="6">No employees found. Create a department first, then add an employee.</td>
+                </tr>
+                <tr th:each="emp : ${employees}">
+                    <td th:text="${emp.id}"></td>
+                    <td th:text="${emp.fullName}"></td>
+                    <td th:text="${emp.email}"></td>
+                    <td th:text="${#temporals.format(emp.createdAt, 'dd-MM-yyyy ')}"></td>
+                    <td th:text="${#temporals.format(emp.updatedAt, 'dd-MM-yyyy')}"></td>
+                    <td th:text="${emp.role}"></td>
+                    <td th:text="${emp.department != null ? emp.department.name : 'N/A'}"></td>
+                    <td>
+                        <a th:href="@{/employees/view/{id}(id=${emp.id})}" class="btn btn-info">View</a>
+                        <a th:href="@{/employees/edit/{id}(id=${emp.id})}" class="btn btn-warning">Edit</a>
+                        <a th:href="@{/employees/delete/{id}(id=${emp.id})}" class="btn btn-danger"
+                        onclick="return confirm('Delete this employee?');">Delete</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+
+            <h2 class="department-text">Departments</h2>
+
+                <form th:action="@{/employees/departments/save}" th:object="${newDepartment}" method="post" class="inline-form" novalidate>
+                <div>
+                    <input type="text" th:field="*{name}" placeholder="Department Name" th:errorclass="input-error">
+                    <span class="error-text" th:if="${#fields.hasErrors('name')}" th:errors="*{name}"></span>
+                </div>
+                <div>
+                    <input type="text" th:field="*{location}" placeholder="Location (e.g. Lagos)" th:errorclass="input-error">
+                    <span class="error-text" th:if="${#fields.hasErrors('location')}" th:errors="*{location}"></span>
+                </div>
+                <div>
+                    <button type="submit" class="btn btn-primary">Add Department</button>
+                </div>
+            </form>
+
+
+            <table>
+                <thead>
+                <tr>
+                    <th>ID</th>
+                    <th>Name</th>
+                    <th>Location</th>
+                    <th>Total Employees</th>
+                    <th>Action</th>
+                </tr>
+                </thead>
+                <tbody>
+                <tr th:each="dept : ${departments}">
+                    <td th:text="${dept.id}"></td>
+                    <td th:text="${dept.name}"></td>
+                    <td th:text="${dept.location}"></td>
+                    <td th:text="${#lists.size(dept.employees)}"></td>
+                    <td>
+                        <a th:href="@{/employees/departments/view/{id}(id=${dept.id})}" class="btn btn-info">View</a>
+                        <a th:href="@{/employees/departments/edit/{id}(id=${dept.id})}" class="btn btn-warning">Edit</a>
+                        <a th:href="@{/employees/departments/delete/{id}(id=${dept.id})}" class="btn btn-danger"
+                        onclick="return confirm('Deleting a department will also delete its employees. Continue?');">Delete</a>
+                    </td>
+                </tr>
+                </tbody>
+            </table>
+        </div>
+    </main>
+</body>
+</html>

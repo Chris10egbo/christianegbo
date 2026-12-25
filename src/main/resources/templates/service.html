@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Service</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Stylesheet -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+
+</head>
+<body>
+    <main class="main-container">
+            <div th:replace="~{fragments/navbar :: navbar}"></div>
+
+
+
+        <header class="service-header">
+
+        <!------<img  th:src="@{/asset/image/backgroundpic.avif}" alt="backgroundpic" id="service-image">---->
+
+        <h1 class="service-topic">Check Out My Projects!.</h1>
+        <span id="clock"></span>
+
+         </header>
+
+        <section class="service-container">
+
+
+                <!-- Project 1: Website Redesign -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/webdevicon.jpg}" alt="websiteRedesign"
+                            class="service-img" loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Web Design with CSS</h2>
+                        <p class="service-desc">A front-end designing.Improved in streamlined user flows and a modernized component library.</p>
+                        <div class="service-tags">
+                            <span class="tag">CSS </span>
+                            <span class="tag">Boostrap</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2: Task Management App -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/mobileappicon.webp}" alt=" Mobile App" class="service-img"
+                            loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Mobile App</h2>
+                        <p class="service-desc">Designed and built a cross-platform mobile app with real-time sync, and  using kotlin and springboot.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag">Kotlin</span>
+                            <span class="tag">Springboot</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3: Analytics Dashboard -->
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/desktop2.webp}" alt="desktop app" class="service-img"
+                            loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Desktop App</h2>
+                        <p class="service-desc">Built school management app, featuring student details, text and exam score sheet.</p>
+                        <div class="service-tags">
+                            <span class="tag"><i class="icon-java"></i>java</span>
+                            <span class="tag"><i class="icon-maven"></i>Maven</span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/dataanalysis.webp}" alt="desktop app" class="service-img" loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Data Visualization</h2>
+                        <p class="service-desc">Data Visualization app, featuring Charts, table and dash board using python panda and flasks.</p>
+                        <div class="service-tags">
+                            <span class="tag"><i class="fab fa-python"></i>Python</span>
+                            <span class="tag"><i class="icon-maven"></i>Flask</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/db3.webp}" alt="database app" class="service-img" loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Database Management</h2>
+                        <p class="service-desc">Database management system with Mysql, and springboot.</p>
+                        <div class="service-tags">
+                            <span class="tag">Mysql</span>
+                            <span class="tag">Springboot</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/fullstack.jpg}" alt=" fullstack" class="service-img" loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Fullstack Development</h2>
+                        <p class="service-desc">Blog post with Java,springboot, Thymeleaf as frontend & Mysql database.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Mysql</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/coding.avif}" alt=" Mobile App" class="service-img" loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Youtube Videodownloder</h2>
+                        <p class="service-desc">Building a desktop app converting youtube video to MP4 using Yt and python.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag">Python</span>
+                            <span class="tag"> flask</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-img-wrapper">
+                        <img th:src="@{/asset/image/dataanalysis.webp}" alt=" Mobile App" class="service-img" loading="lazy" />
+
+                    </div>
+                    <div class="service-info">
+                        <h2 class="service-title">Bank ATM App</h2>
+                        <p class="service-desc">Designed and built a cross-platform desktop app ATM with real-time sync, using java and maven.
+                        </p>
+                        <div class="service-tags">
+                            <span class="tag">Java</span>
+                            <span class="tag">Maven</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+        <section>
+    </main>
+     <div th:replace="~{fragments/footer :: footer}"></div>
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script th:src="@{/js/main.js}"></script>
+</body>
+</html>
