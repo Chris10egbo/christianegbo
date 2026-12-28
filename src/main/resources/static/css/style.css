@@ -1,4 +1,5 @@
-@import url('https://fonts.googleapis.com/css3?family=Lato:wght@300%display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap');
+@import url('https://googleapis.com');
 
 :root {
     /* Light Theme */
@@ -1465,13 +1466,10 @@ img:hover{
     margin:5px;
     padding:5px;
     text-align:center;
-    overflow:hidden;
-    font-size:12px;
-    font-weight:bold;
-    text-decoration: none;
-    list-style: none;
+
 
 }
+
 
 /*Dashboard aside*/
 .aside-container{
@@ -1589,14 +1587,6 @@ img:hover{
     flex-direction: column;
     padding: 20px;
 }
-/*
-.userdetailslog{
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    margin-bottom: 20px;
-}
-    */
 
 .logoutbtn{
     margin-top: 15px;
@@ -1872,100 +1862,413 @@ input, select {
 }
 
 /* Responsive */
-@media (max-width: 992px) {
-    .hero {
-        flex-direction: column-reverse;
-        text-align: center;
-        gap: 3rem;
-        padding-block: 4rem;
-    }
+/* =========================================================
+   RESPONSIVE MEDIA QUERIES (DESKTOP, TABLET & MOBILE)
+   ========================================================= */
 
-    .hero-content {
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-    }
-
-    .hero-actions {
-        align-items: center;
-    }
-
-    .contact-grid {
-        grid-template-columns: 1fr;
-        gap: 2.5rem;
+/* 1. Large Desktop & Widescreen (1200px and above) */
+@media (min-width: 1200px) {
+    .section-container,
+    .skills-container,
+    .certificate-container {
+        max-width: 1200px;
+        margin-inline: auto;
     }
 }
 
-@media (max-width: 768px) {
-    .navbar .nav-container {
-        padding: 1rem 5%;
+/* 2. Laptop & Small Desktop (993px to 1199px) */
+@media (min-width: 993px) and (max-width: 1199px) {
+    .navlist {
+        width: 600px;
     }
 
-    .nav-links {
-        display: flex;
-        position: fixed;
-        top: 0;
-        left: 0;
+    .admin-main {
+        width: auto;
+    }
+
+    .customer-card {
+        width: 92%;
+    }
+
+    .skill-card {
+        width: 90%;
+    }
+}
+
+/* 3. Tablet & iPad (769px to 992px) */
+@media (max-width: 992px) {
+    /* Navbar */
+    .navbar {
+        padding-inline: 20px;
+        height: auto;
+        min-height: 75px;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .navlist {
+        width: 65%;
+        min-width: 420px;
+        margin-bottom: 0;
+        padding: 8px 12px;
+    }
+
+    #nav-brand,
+    .navbug {
+        margin-bottom: 0;
+    }
+
+    /* Home Hero */
+    .flex-header h1 {
+        font-size: 44px;
+    }
+
+    .flex-header .hero-head {
+        margin-left: 0;
+    }
+
+    .img-thumbnail {
+        width: 340px;
+        height: 340px;
+    }
+
+    .section-flex {
+        padding-top: 50px;
+        padding-inline: 20px;
+    }
+
+    .section-flex .myname {
+        font-size: 3.25rem;
+    }
+
+    /* About Page */
+    .about-grid {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .about-text-col {
+        margin-right: 0;
         width: 100%;
-        height: 100vh;
-        background: rgba(252, 252, 252, 1);
+        align-items: center;
+    }
+
+    .box-1,
+    .table-section {
+        width: 90%;
+        max-width: 700px;
+    }
+
+    /* Service Page */
+    .service-header {
+        height: 55vh;
+        background-size: cover;
+        background-position: center;
+    }
+
+    .service-topic {
+        margin-top: 180px;
+        font-size: 40px;
+    }
+
+    /* Contact, Certificate & Skills */
+    .infomation-card,
+    .cert-card,
+    .skill-card {
+        width: 90%;
+        max-width: 700px;
+    }
+
+    #contact-submitBtn {
+        width: 50%;
+    }
+
+    /* Admin & Customer Pages */
+    .admin-container {
         flex-direction: column;
+    }
+
+    .admin-aside,
+    .admin-main {
+        width: 100%;
+        flex: none;
+    }
+
+    .adminmain-container {
+        flex-wrap: wrap;
         justify-content: center;
-        align-items: center;
-        padding: 0;
-        border: none;
-        gap: 2.5rem;
-        opacity: 0;
-        pointer-events: none;
-        transition: opacity 0.4s ease;
-        z-index: 900;
     }
 
-    [data-theme="dark"] .nav-links {
-        background: rgba(13, 13, 13, 1);
+    .customer-card {
+        width: 95%;
+        overflow-x: auto;
+    }
+}
+
+/* 4. Mobile Phones & Small Tablets (768px and below) */
+@media (max-width: 768px) {
+    /* Mobile Navbar */
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 15px 10px;
+        gap: 12px;
+        position: relative;
     }
 
-    .nav-links.active {
-        opacity: 1;
-        pointer-events: auto;
+    .navlist {
+        flex-direction: column;
+        width: 92%;
+        min-width: unset;
+        gap: 10px;
+        padding: 12px;
+        margin-bottom: 0;
     }
 
-    .nav-links a {
-        font-size: 2rem;
-        font-weight: 700;
-        font-family: inherit;
-        color: var(--text-muted);
-        transition:
-            color 0.3s ease,
-            transform 0.3s ease;
+    .navlog {
+        width: 92%;
+        justify-content: center;
+        gap: 25px;
     }
 
-    .nav-links a:hover,
-    .nav-links a.active {
-        color: var(--text-main);
-        transform: translateX(10px);
+    /* Home Hero */
+    .flex-header .hero-subtitle {
+        text-align: center;
+        text-indent: 0;
+        padding-inline: 15px;
+        font-size: 0.85rem;
     }
 
-    .mobile-toggle {
-        display: block;
-        z-index: 999;
+    .flex-header h1 {
+        font-size: 32px;
+        padding-inline: 10px;
     }
 
-    .hero-title {
-        font-size: 3rem;
+    #clock {
+        align-self: center;
+        margin-top: 8px;
     }
 
-    .hero-desc {
-        font-size: 1.1rem;
+    .img-thumbnail {
+        width: 260px;
+        height: 260px;
     }
 
-    .hero-actions {
+    .section-flex {
+        padding-top: 30px;
+        padding-inline: 16px;
+        text-align: center;
+    }
+
+    .section-head {
+        font-size: x-large;
+        word-spacing: 4px;
+    }
+
+    .section-flex .myname {
+        font-size: 2.4rem;
+        padding: 15px 0;
+    }
+
+    .section-flex p {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+
+    /* About Page */
+    #about-title,
+    #admin-title {
+        font-size: 34px;
+        margin: 10px;
+        text-align: center;
+    }
+
+    .rounded-circle,
+    .admin-circle {
+        width: 190px;
+        height: 190px;
+    }
+
+    .box-1,
+    .table-section {
+        width: 94%;
+        margin: 10px auto;
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .box-1:hover {
+        transform: translateY(-4px);
+    }
+
+    .section-text-2,
+    .hobbies-text {
+        grid-template-columns: 1fr;
+    }
+
+    /* Service Page */
+    .service-header {
+        height: 40vh;
+    }
+
+    .service-topic {
+        margin-top: 110px;
+        font-size: 30px;
+        word-spacing: 4px;
+    }
+
+    .service-container {
+        grid-template-columns: 1fr;
+        margin: 1rem;
+        padding: 10px;
+        gap: 1.5rem;
+    }
+
+    /* Contact Page */
+    .contact-container {
+        margin: 10px;
+        padding: 10px;
+        width: 100%;
+    }
+
+    .infomation-card {
+        width: 94%;
+        margin: 10px auto;
+        padding: 1.2rem;
+    }
+
+    .info-item {
+        flex-direction: column;
+        text-align: center;
+        gap: 0.8rem;
+    }
+
+    .contact-card {
+        padding: 1.5rem;
+        width: 94%;
+        margin-inline: auto;
+    }
+
+    #contact-submitBtn {
+        width: 100%;
+    }
+
+    /* Certificate Page */
+    .cert-card {
         flex-direction: column;
         align-items: center;
+        text-align: center;
+        width: 92%;
+        height: auto;
+        margin: 12px auto;
+        gap: 12px;
     }
 
-    .hero-image {
-        max-width: 250px;
-        height: 250px;
+    .cert-card:hover {
+        transform: translateY(-5px);
+    }
+
+    .cert-card img {
+        margin-right: 0;
+        width: 140px;
+        height: 95px;
+    }
+
+    /* Skills Page */
+    .skill-card {
+        width: 92%;
+        margin: 12px auto;
+        padding: 15px;
+    }
+
+    .language {
+        margin: 8px;
+        padding: 8px;
+    }
+
+    .card-items {
+        width: 100px;
+        height: 130px;
+    }
+
+    /* Auth & Customer Forms */
+    .register-container,
+    .login-container,
+    .customerform-container {
+        margin: 15px;
+        padding: 15px;
+    }
+
+    .register-card,
+    .login-card,
+    .customeredit-card {
+        width: 100%;
+        padding: 15px;
+    }
+
+    .login-control,
+    .register-control {
+        width: 100%;
+    }
+
+    .customer-header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .customerlogout {
+        align-self: center;
+    }
+
+    /* Footer */
+    footer {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 15px;
+        gap: 15px;
+    }
+
+    .socials,
+    .footer-container {
+        margin: 5px 0;
+        padding: 10px;
+        align-items: center;
+    }
+
+    .footer-left {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+/* 5. Extra Small Mobile Phones (480px and below) */
+@media (max-width: 480px) {
+    .flex-header h1 {
+        font-size: 26px;
+    }
+
+    .img-thumbnail {
+        width: 210px;
+        height: 210px;
+    }
+
+    .section-flex .myname {
+        font-size: 1.95rem;
+    }
+
+    .section-flex .btn {
+        width: 140px;
+        height: 45px;
+        margin: 10px;
+    }
+
+    .card-items {
+        width: 85px;
+        height: 115px;
+    }
+
+    .card-items img {
+        height: 70px;
     }
 }
