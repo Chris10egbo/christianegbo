@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap');
-@import url('https://googleapis.com');
 
 :root {
     /* Light Theme */
@@ -42,7 +41,8 @@
     margin: 0;
     box-shadow: none;
     box-sizing: border-box;
-    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Lato, sans-serif;
+
 }
 
 html,
@@ -55,10 +55,10 @@ body {
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    font-family: Lato, sans-serif;
     font-size: 0.9em;
     line-height: 1.6;
     background-color: none;
+    min-height: 100vh;
 }
 
 main {
@@ -80,7 +80,7 @@ main {
     flex-direction:row;
     flex-grow: 0;
     width: 100%;
-    height: 80px;
+    height: 6.25rem;
     color: #fff;
     background-color: black;
 }
@@ -91,7 +91,7 @@ main {
     padding-bottom: 10px;
     list-style: none;
     border-radius: 6px;
-    border: 1 solid white;
+    border: 1px solid white;
 
 }
 .navlist{
@@ -155,15 +155,12 @@ main {
     color: #fff;
     cursor: pointer;
     border: none;
-    display: flex;
-    justify-content:space-evenly;
-    align-items: center;
-    flex-direction: row;
+    align-self: center;
 }
 .btnlogout:hover{
     color: #d44a4a;
     text-decoration: underline;
-    border: none;
+    border: 0px;
     border-radius: none;
 }
 
@@ -222,8 +219,7 @@ h1 {
 }
 
 #clock {
-    background-color:grey;
-    color: #f2f2f2;
+    color: #ffffff;
     align-self: self-end;
     padding: 10px;
     margin: 0px;
@@ -279,7 +275,7 @@ h1 {
     align-items: center;
     flex-grow: 1;
     line-height: 2.3125rem;
-    padding-top: 100px;
+    padding-top: 10px;
 }
 
 .section-head {
@@ -289,12 +285,12 @@ h1 {
     height: 80px;
     height: fit-content;
     padding: 10px;
-    margin-right: 0;
-    margin-left: left;
+    margin-right: 0px;
+    margin-left: auto;
     font-size: xx-large;
     font-style: oblique;
     word-spacing: 10px;
-    background-color: none;
+    background-color: transparent;
 }
 
 .section-flex p {
@@ -321,11 +317,11 @@ h1 {
     background: linear-gradient(20deg, #c22b2b, #72fb2f);
     width: 100px;
     height: 50px;
-    padding: auto;
+    padding: 10px 20px;
     border-radius: 15px;
     margin: 20px;
     color: #fff;
-    box-shadow: 0 4px 18px rgba(79, 1480, 255, 0.15);
+    box-shadow: 0 4px 18px rgba(79, 180, 255, 0.15);
     cursor: pointer;
     transition:
         transform 0.18s cubic-bezier(0.4, 0.5, 0.165, 1),
@@ -354,6 +350,7 @@ footer {
     align-items: center;
     color: #fff;
     background-color: black;
+
 
 }
 .socials {
@@ -412,8 +409,6 @@ footer {
 
 .socials a {
     display: inline-flex;
-
-
 }
 
 .socials a:hover {
@@ -436,12 +431,6 @@ header .page-title {
     background-color: #fff;
     padding-bottom: 20px;
 
-}
-
-.about-clock {
-    color: black;
-    padding: 10px;
-    margin: 10px;
 }
 
 .section-container {
@@ -925,7 +914,7 @@ section .section-container {
 }
 .cert-card{
     display:flex;
-    flex-direction: flow;
+    flex-direction: row;
     background: var(--card-bg);
     border: 1px solid var(--nav-border);
     width: 700px;
@@ -947,7 +936,7 @@ section .section-container {
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
     border-color: var(--accent);
 }
-img{
+.cert-card img{
     width: 150px;
     height: 100px;
     padding: 10 px;
@@ -961,7 +950,7 @@ img{
         transform 0.4s cubic-bezier(0.22, 0.82, 0.36, 1)
         box-shadow 0.4s cubic-bezier(0.22, 0.82, 0.36, 1);
 }
-img:hover{
+.cert-card img:hover{
     transform: scale(1.09) translateY(8px);
     box-shadow: 0 4px 32px rgba(0,0,0,0.18);
 }
@@ -1014,7 +1003,7 @@ img:hover{
 
 .languages-card{
     display: flex;
-    align-items: row;
+    align-items: center;
     justify-content: center;
     flex-direction: row;
     flex-wrap:wrap;
@@ -1313,7 +1302,7 @@ img:hover{
 }
 .adminmain-container{
     display:flex;
-    flex-direction:flow;
+    flex-direction:row;
     gap:15px;
 }
 .admindash-card{
@@ -1381,7 +1370,7 @@ img:hover{
 }
 .customer-body{
     display: flex;
-    justify-content: column;
+    justify-content: center;
     flex-direction: column;
     align-items: center;
     width: 100%;
@@ -1878,8 +1867,48 @@ input, select {
 
 /* 2. Laptop & Small Desktop (993px to 1199px) */
 @media (min-width: 993px) and (max-width: 1199px) {
-    .navlist {
-        width: 600px;
+    body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Lato, sans-serif;
+    line-height: 1.0;
+    background-color: none;
+    font-size: 1.2em;
+  }
+    main {
+        flex-grow: 1;
+    }
+
+    .main-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .navbar {
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content:space-around;
+        align-items: center;
+        flex-direction:row;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+        color: #fff;
+        background-color: black;
+    }
+    .hero-head {
+    width: 100%;
+
+    }
+
+    #clock {
+        color: #ffffff;
+        align-self: self-end;
+        padding: 10px;
+        margin: 0px;
+        font-weight:bold;
     }
 
     .admin-main {
@@ -1897,14 +1926,38 @@ input, select {
 
 /* 3. Tablet & iPad (769px to 992px) */
 @media (max-width: 992px) {
-    /* Navbar */
-    .navbar {
-        padding-inline: 20px;
-        height: auto;
-        min-height: 75px;
-        flex-wrap: wrap;
-        gap: 10px;
+    body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    font-family: Lato, sans-serif;
+    line-height: 1.0;
+    background-color: none;
+    font-size: 1.2em;
+  }
+    main {
+        flex-grow: 1;
     }
+
+    .main-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    .navbar {
+        position: sticky;
+        top: 0;
+        display: flex;
+        justify-content:space-around;
+        align-items: center;
+        flex-direction:row;
+        flex-wrap: wrap;
+        width: 100%;
+        height: auto;
+        color: #fff;
+        background-color: black;
+    }
+    /* Navbar */
 
     .navlist {
         width: 65%;
@@ -1925,6 +1978,14 @@ input, select {
 
     .flex-header .hero-head {
         margin-left: 0;
+    }
+
+    #clock {
+        color: #ffffff;
+        align-self: self-end;
+        padding: 10px;
+        margin: 0px;
+        font-weight:bold;
     }
 
     .img-thumbnail {
@@ -1973,6 +2034,9 @@ input, select {
     }
 
     /* Contact, Certificate & Skills */
+    .section-container{
+        display: flex;
+    }
     .infomation-card,
     .cert-card,
     .skill-card {
@@ -2046,7 +2110,8 @@ input, select {
     }
 
     #clock {
-        align-self: center;
+        color: #ffffff;
+        align-self: flex-end;
         margin-top: 8px;
     }
 
@@ -2126,16 +2191,81 @@ input, select {
     }
 
     /* Contact Page */
-    .contact-container {
-        margin: 10px;
-        padding: 10px;
-        width: 100%;
+    .section-container,
+    .contact-container{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding-top: 0;
+        padding-bottom: 20px;
+        margin-top: 0;
+    }
+    .contact-info {
+    display: flex;
+    flex-direction: column;
+
     }
 
     .infomation-card {
-        width: 94%;
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 1.09rem;
         margin: 10px auto;
-        padding: 1.2rem;
+        background: var(--nav-bg);
+        border: 1px solid var(--nav-border);
+        border-radius: 16px;
+        text-decoration: none;
+        flex-grow: 0;
+        width: 80%;
+    }
+
+    .info-items {
+        display: flex;
+        flex-direction: column;
+        gap: 0.625rem;
+    }
+
+    .info-item {
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        padding: 0.5rem;
+        background: var(--nav-bg);
+        border: 1px solid var(--nav-border);
+        border-radius: 16px;
+        text-decoration: none;
+        transition:
+            transform 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+            box-shadow 0.3s ease,
+            border-color 0.3s ease;
+    }
+
+    .text-link-card.info-item:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+        border-color: var(--accent);
+    }
+
+    .text-link-card.info-item:hover .info-icon {
+        background: var(--accent);
+        color: #fff;
+    }
+
+    .info-icon {
+        width: 20px;
+        height: 20px;
+        border-radius: 50%;
+        background: var(--btn-sec-border);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent);
+        flex-shrink: 0;
+        transition:
+            background 0.3s ease,
+            color 0.3s ease;
     }
 
     .info-item {
@@ -2143,18 +2273,18 @@ input, select {
         text-align: center;
         gap: 0.8rem;
     }
-
-    .contact-card {
-        padding: 1.5rem;
-        width: 94%;
-        margin-inline: auto;
-    }
-
     #contact-submitBtn {
         width: 100%;
     }
 
     /* Certificate Page */
+    .certification-container{
+        display: flex;
+        justify-content:center;
+        align-items: center;
+        flex-direction: column;
+    }
+
     .cert-card {
         flex-direction: column;
         align-items: center;
@@ -2176,10 +2306,15 @@ input, select {
     }
 
     /* Skills Page */
+    .skills-container{
+        display:flex;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
     .skill-card {
         width: 92%;
-        margin: 12px auto;
-        padding: 15px;
+        margin: 10px auto;
+        padding: 10px;
     }
 
     .language {
