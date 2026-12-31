@@ -2051,6 +2051,14 @@ input, select {
         margin: 10px;
         padding: 10px;
     }
+    .navbug a{
+        text-decoration: none;
+        color: #fff;
+        font-size: 1.2rem;
+        font-weight: bold;
+        margin: 10px;
+        padding: 10px;
+    }
     .navlog{
         cursor: pointer;
         color: #fff;
