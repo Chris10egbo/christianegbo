@@ -2084,7 +2084,7 @@ input, select {
 
     .section-container {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
     flex-grow: 1;
     padding-top: 0;
@@ -2116,7 +2116,7 @@ input, select {
         margin-right: 10px;
         margin-left: 0px;
         text-align: center;
-        width: 12.0rem;
+
     }
 
     .section-head {
@@ -2130,8 +2130,8 @@ input, select {
     }
 
     .section-flex p {
-        font-size: 1.5rem;
-        line-height: 1.2px;
+        font-size: 1.0rem;
+        line-height: 10px;
     }
 
     .home-bottom{
