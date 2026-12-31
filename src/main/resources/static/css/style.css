@@ -1,5 +1,4 @@
 @import url('https://fonts.googleapis.com/css2?family=Lato:wght@300&display=swap');
-@import url('https://googleapis.com');
 
 :root {
     /* Light Theme */
@@ -91,7 +90,7 @@ main {
     padding-bottom: 10px;
     list-style: none;
     border-radius: 6px;
-    border: 1 solid white;
+    border: 1px solid white;
 
 }
 .navlist{
@@ -101,7 +100,7 @@ main {
     flex-direction:row;
     border: 1px solid #fff;
     border-radius: 5px;
-    width: 800px;
+    width: 60%;
     margin-bottom: 10px;
 }
 .navlist a{
@@ -325,7 +324,7 @@ h1 {
     border-radius: 15px;
     margin: 20px;
     color: #fff;
-    box-shadow: 0 4px 18px rgba(79, 1480, 255, 0.15);
+    box-shadow: 0 4px 18px rgba(79, 180, 255, 0.15);
     cursor: pointer;
     transition:
         transform 0.18s cubic-bezier(0.4, 0.5, 0.165, 1),
@@ -1899,15 +1898,17 @@ input, select {
 @media (max-width: 992px) {
     /* Navbar */
     .navbar {
-        padding-inline: 20px;
-        height: auto;
-        min-height: 75px;
-        flex-wrap: wrap;
-        gap: 10px;
+        width: 100%;
+        display: flex;
+        flex-direction: row;
+        justify-content: space-around;
+        align-items: center;
+        flex-grow: 0;
+        height: 80px;
     }
 
     .navlist {
-        width: 65%;
+        width: 60%;
         min-width: 420px;
         margin-bottom: 0;
         padding: 8px 12px;
@@ -1920,37 +1921,49 @@ input, select {
 
     /* Home Hero */
     .flex-header h1 {
-        font-size: 44px;
+        font-size: 10px;
     }
 
     .flex-header .hero-head {
         margin-left: 0;
     }
+    .section-container {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        padding-top: 0;
+        margin-top: 0;
+        line-height: 20.px;
+    }
 
     .img-thumbnail {
-        width: 340px;
-        height: 340px;
+        width: 300px;
+        height: 300px;
+        border-radius: 50%;
+        object-fit: cover;
+        box-shadow: 0 5px 16px rgba(0, 0, 0, 0.08);
+        cursor: pointer;
     }
 
     .section-flex {
-        padding-top: 50px;
-        padding-inline: 20px;
+        padding-top: 0px;
+        padding-inline: 0px;
     }
 
     .section-flex .myname {
-        font-size: 3.25rem;
+        font-size: 0.42rem;
     }
 
     /* About Page */
     .about-grid {
         flex-direction: column;
         align-items: center;
-        gap: 1.5rem;
+        gap: 5px;
     }
 
     .about-text-col {
         margin-right: 0;
-        width: 100%;
+        width: 80%;
         align-items: center;
     }
 
