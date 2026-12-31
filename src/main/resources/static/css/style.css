@@ -2059,7 +2059,7 @@ input, select {
     .flex-header .hero-subtitle {
         text-align: center;
         text-indent: 0;
-        padding-inline: 15px;
+        padding: 15px;
         font-size: 0.85rem;
     }
 
@@ -2070,7 +2070,7 @@ input, select {
 
     #clock {
         align-self: flex-end;
-        margin-top: 8px;
+        margin: 8px;
     }
 
     .section-container {
@@ -2080,14 +2080,16 @@ input, select {
     padding-top: 0;
     margin-top: 0;
     line-height: 25.6px;
+    max-height: fit-content;
     }
 
     .container {
         display: flex;
         justify-content: center;
+        flex-direction: column;
         align-items: center;
         padding-top: 0;
-        padding-bottom: 10px;
+        padding: 10px;
         margin-top: 0;
     }
     .img-thumbnail {
