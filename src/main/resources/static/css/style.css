@@ -2048,7 +2048,6 @@ input, select {
         flex-direction:row;
         border: none;
         width: 20%;
-
     }
 
     .navlog{
@@ -2085,8 +2084,9 @@ input, select {
 
     .section-container {
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     align-items: center;
+    flex-wrap: wrap;
     padding-top: 0;
     margin-top: 0;
     line-height: 25.6px;
@@ -2102,11 +2102,11 @@ input, select {
         margin: 0px;
     }
     .img-thumbnail {
-        width: 200px;
-        height: 200px;
+        width: 150px;
+        height: 150px;
         border-radius: 50%;
         object-fit: cover;
-        order: initial;
+        align-self: flex-start;
     }
 
     .section-flex {
@@ -2128,6 +2128,13 @@ input, select {
     .section-flex p {
         font-size: 1rem;
         line-height: 1.6;
+    }
+    .section-flex .home-bottom{
+        align-items: end;
+    }
+    .home-bottom{
+        display: flex;
+        flex-direction: column;
     }
 
     /* About Page */
