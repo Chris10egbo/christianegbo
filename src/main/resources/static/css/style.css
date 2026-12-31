@@ -2112,8 +2112,6 @@ input, select {
 
     .section-flex {
         text-align: center;
-        background-color: red;
-        line-height: 18px;
 
     }
 
@@ -2129,7 +2127,7 @@ input, select {
 
     .section-flex p {
         font-size: 1.0rem;
-        line-height: 10px;
+        line-height: 1.6;
     }
 
     .home-bottom{
