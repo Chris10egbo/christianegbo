@@ -2126,12 +2126,10 @@ input, select {
     }
 
     .section-flex p {
-        font-size: 1rem;
-        line-height: 1.6;
+        font-size: 0.5rem;
+        line-height: 0.9px;
     }
-    .section-flex .home-bottom{
-        align-items: end;
-    }
+
     .home-bottom{
         display: flex;
         flex-direction: column;
