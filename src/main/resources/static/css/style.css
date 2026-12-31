@@ -2101,16 +2101,18 @@ input, select {
         margin: 0px;
     }
     .img-thumbnail {
-        width: 150px;
-        height: 150px;
+        width: 200px;
+        height: 200px;
         border-radius: 50%;
         object-fit: cover;
         align-self: flex-start;
+        margin-top: 30px;
+        padding-top: 30px;
     }
 
     .section-flex {
-        margin: 10px;
-        padding: 10px;
+        margin-top: 10px;
+        padding-top: 10px;
         text-align: center;
     }
 
@@ -2125,8 +2127,8 @@ input, select {
     }
 
     .section-flex p {
-        font-size: 0.5px;
-        line-height: 0.5px;
+        font-size: 10px;
+        line-height: 0.9px;
     }
 
     .home-bottom{
