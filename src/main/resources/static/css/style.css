@@ -2043,12 +2043,12 @@ input, select {
     }
     .navbug{
         display: flex;
-        justify-content: space-evenly;
+        justify-content: space-between;
         align-items: center;
         flex-direction:row;
         border: none;
-        width: 25%;
-        background-color: #1976d2;
+        width: 20%;
+
     }
     .navlog{
         cursor: pointer;
