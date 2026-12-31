@@ -2098,12 +2098,14 @@ input, select {
         justify-content: center;
         flex-direction: column;
         align-items: center;
-        padding: 10px;
-        margin: 10px;
+        padding: 0px;
+        margin: 0px;
     }
     .img-thumbnail {
-        width: 260px;
-        height: 260px;
+        width: 200px;
+        height: 200px;
+        border-radius: 50%;
+        object-fit: cover;
     }
 
     .section-flex {
