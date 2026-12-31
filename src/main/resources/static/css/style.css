@@ -2101,8 +2101,8 @@ input, select {
         margin: 0px;
     }
     .img-thumbnail {
-        width: 250px;
-        height: 250px;
+        width: 200px;
+        height: 200px;
         border-radius: 50%;
         object-fit: cover;
         align-self: flex-start;
@@ -2111,11 +2111,8 @@ input, select {
     }
 
     .section-flex {
-        margin-top: 0px;
-        padding-top: 0px;
-        margin-right: 10px;
-        margin-left: 0px;
         text-align: center;
+        background-color: red;
 
     }
 
