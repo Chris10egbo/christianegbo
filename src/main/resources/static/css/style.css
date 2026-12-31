@@ -2113,6 +2113,7 @@ input, select {
     .section-flex {
         text-align: center;
         background-color: red;
+        line-height: 18px;
 
     }
 
