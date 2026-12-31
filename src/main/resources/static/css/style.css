@@ -2245,7 +2245,7 @@ input, select {
 
     /* Footer */
     footer {
-        flex-direction: column;
+        flex-direction: row;
         text-align: center;
         padding: 25px 15px;
         gap: 15px;
