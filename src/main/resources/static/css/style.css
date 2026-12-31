@@ -2127,8 +2127,8 @@ input, select {
     }
 
     .section-flex p {
-        font-size: 10px;
-        line-height: 0.9px;
+        font-size: 1.5rem;
+        line-height: 1.2px;
     }
 
     .home-bottom{
