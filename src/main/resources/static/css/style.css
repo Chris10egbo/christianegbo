@@ -2106,6 +2106,7 @@ input, select {
         height: 200px;
         border-radius: 50%;
         object-fit: cover;
+        order: initial;
     }
 
     .section-flex {
