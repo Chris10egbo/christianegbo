@@ -34,8 +34,8 @@
                 </div>
                  <div class="navbug ">
                         <span sec:authorize="!isAuthenticated()" class="navlog">
-                        <a th:href="@{/login}" >Login</a>
-                        <a th:href="@{/register}">Sign In</a>
+                        <a th:href="@{/login}" class="arclog" >Login</a>
+                        <a th:href="@{/register}" class="arclog">Sign In</a>
                         </span>
                         <form sec:authorize="isAuthenticated()" th:action="@{/logout}" method="post" class="navlog">
                          <button type="submit" class="btnlogout">Log Out</button>
