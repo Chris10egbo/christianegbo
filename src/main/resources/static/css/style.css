@@ -2153,10 +2153,8 @@ input, select {
 
     }
     #about-container{
-        display: flex;
-        height: 250vh;
-        flex-direction: column;
-        justify-content: center;
+        display: block;
+        height: 350vh;
         margin:5px;
         padding: 5px;
     }
