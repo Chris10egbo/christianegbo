@@ -2368,9 +2368,8 @@ input, select {
     .skill-card{
         width: 90%;
         background: none;
-        border: 1px solid var(--nav-border);
+        border: 1px solid gray;
         border-radius: 10px;
-        overflow: hidden;
         display: flex;
         margin:5px;
         padding:5px;
