@@ -2030,6 +2030,7 @@ input, select {
         align-items: center;
         flex-grow: 0;
         height: 100px;
+        padding: 1rem;
 
     }
 
@@ -2184,7 +2185,10 @@ input, select {
         display:grid;
         grid-template-columns: repeat(3, 1fr);
         gap: 8px;
-
+    }
+    .footer {
+        padding: 1rem;
+        margin-top: 1rem;
     }
 
     /* Service Page */
