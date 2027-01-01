@@ -2357,7 +2357,12 @@ input, select {
         padding: 5px auto;
         overflow: visible;
 
-
+    }
+    #about-pics{
+        width:150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
     }
 
     .skill-card{
