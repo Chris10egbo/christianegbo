@@ -2152,6 +2152,11 @@ input, select {
         height: 120px;
 
     }
+    #about-container{
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+        gap: 20px;
+    }
     .box-1 {
         display: flex;
         flex-direction: column;
@@ -2166,6 +2171,7 @@ input, select {
         height: auto;
 
     }
+
 
     .section-text-2,
     .hobbies-text {
