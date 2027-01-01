@@ -2221,7 +2221,7 @@ input, select {
     .contact-info{
         display: grid;
         grid-template-columns: repeat(3,1fr);
-        gap: 8px;
+        row-gap: 10px;
         background-color: red;
 
 
@@ -2236,6 +2236,7 @@ input, select {
         text-decoration: none;
         flex-grow: 0;
         width: 200px;
+
     }
 
 
