@@ -2214,8 +2214,8 @@ input, select {
     #contact-main{
         display: grid;
         grid-template-columns: repeat(3,1fr);
-        grid-template-rows: auto auto auto;
-        gap: 10px;
+        align-content:space-evenly
+
     }
 
 
