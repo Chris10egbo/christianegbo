@@ -2351,6 +2351,7 @@ input, select {
         height: 100dvh;
         margin: 5px auto;
         padding: 5px auto;
+        overflow: scroll;
 
     }
 
