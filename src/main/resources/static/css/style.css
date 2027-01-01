@@ -2168,8 +2168,8 @@ input, select {
         align-items: center;
         line-height: 1.0;
         border-radius: 5px;
-        width: 100px;
-        background: var(--nav-bg);
+        width: 300px;
+        background: red;
         border: 0px solid gray;
         margin: 5px auto;
         padding: 5px;
