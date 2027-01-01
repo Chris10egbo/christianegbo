@@ -2368,7 +2368,7 @@ input, select {
         font-family: inherit;
         font-size: 14px;
     }
-    .languages-m-2{
+    .languages{
         font-size: 14px;
         margin: 5px;
         padding:5px;
@@ -2377,6 +2377,9 @@ input, select {
     .card-items {
         width: 60px;
         height: auto;
+    }
+    .section-card{
+        font-size: 12px;
     }
 
     /* Auth & Customer Forms */
