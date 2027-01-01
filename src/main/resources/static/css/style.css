@@ -2359,7 +2359,7 @@ input, select {
 
 
     }
-    
+
     .skill-card{
         width: 90%;
         background: none;
@@ -2400,6 +2400,11 @@ input, select {
     .card-items {
         width: 90%;
         height: auto;
+    }
+    .card-items img{
+        width:50px;
+        height: 50px;
+        object-fit: cover;
     }
     .section-card{
         font-size: 12px;
