@@ -2219,18 +2219,19 @@ input, select {
     }
 
     .contact-info{
-        display: grid;
-        grid-template-columns: repeat(2,1fr);
-        grid-template-rows: repeat(4,1fr);
-        row-gap: 8px;
+        display: flex;
+        flex-direction: column;
         background-color: red;
 
     }
-    .contact-info .infomation-card{
-        grid-column: 1/span 2;
+    /*
+    .contact-info .infomation-card >*:first-child{
+        grid-template-columns: repeat(2,1fr);
+        grid-template-rows: repeat(4,1fr);
+        row-gap: 8px;
 
-    }
-    
+    }*/
+
 
 
     /* Service Page */
