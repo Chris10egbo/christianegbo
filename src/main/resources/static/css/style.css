@@ -2153,9 +2153,11 @@ input, select {
 
     }
     #about-container{
-        display: grid;
-        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-        gap: 20px;
+        display: flex;
+        height: 250vh;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 50px;
     }
     .box-1 {
         display: flex;
