@@ -2225,20 +2225,12 @@ input, select {
         row-gap: 8px;
         background-color: red;
 
+    }
+    .contact-info .infomation-card{
+        grid-column: 1/span 2;
 
     }
-    .infomation-card {
-        display: flex;
-        justify-content: center;
-        flex-direction: column;
-        align-items: flex-start;
-        border: 1px solid var(--nav-border);
-        border-radius: 5px;
-        text-decoration: none;
-        flex-grow: 0;
-        width: 100px;
-
-    }
+    
 
 
     /* Service Page */
