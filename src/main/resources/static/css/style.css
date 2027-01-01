@@ -2220,8 +2220,10 @@ input, select {
 
     .contact-info{
         display: grid;
-        grid-template-columns: repeat(3,2fr);
+        grid-template-columns: repeat(3,1fr);
+        gap: 8px;
         background-color: red;
+
 
     }
 
