@@ -2152,16 +2152,19 @@ input, select {
         height: 120px;
 
     }
-
-    .box-1{
-        width: 45%;
+    .box-1 {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        line-height: 1.0;
+        border-radius: 5px;
+        width: 100px;
+        background: var(--nav-bg);
+        border: 0px solid gray;
         margin: 5px auto;
         padding: 5px;
-        overflow-y: auto;
-    }
+        height: auto;
 
-    .box-1:hover {
-        transform: translateY(-4px);
     }
 
     .section-text-2,
