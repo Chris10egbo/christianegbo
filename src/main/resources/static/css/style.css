@@ -2395,12 +2395,12 @@ input, select {
         padding:5px;
     }
     .languages-card{
-        width: 100%;
-        background-color: red;
+        width: 80%;
         height: auto;
+        font-size: 10;
     }
     .card-items {
-        width: 90%;
+        width: 70%;
         height: auto;
     }
     .card-items img{
