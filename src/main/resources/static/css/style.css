@@ -2140,11 +2140,15 @@ input, select {
     }
 
     /* About Page */
-    #about-title,
-    #admin-title {
-        font-size: 34px;
+    #about-title{
+        padding-top: 10px;
+        padding-bottom: 5px;
         margin: 10px;
-        text-align: center;
+        color: #c22b2b;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 30px;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px #000000;
     }
 
     .rounded-circle {
