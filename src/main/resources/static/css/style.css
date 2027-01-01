@@ -2340,9 +2340,9 @@ input, select {
 
     }
     .skills-title{
-        padding-top: 0px;
+        padding-top: 5px;
         padding-bottom: 5px;
-        margin: 5px;
+        margin: 3px;
         color: #c22b2b;
         font-family: 'Courier New', Courier, monospace;
         font-size: 20px;
@@ -2367,6 +2367,7 @@ input, select {
         border-radius: 50%;
         object-fit: cover;
         margin-top: 0px auto;
+        padding: 0px auto;
 
     }
 
