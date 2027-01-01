@@ -2200,7 +2200,7 @@ input, select {
         padding: 5px;
 
     }
-    .contac-title {
+    .contact-title {
         padding-top: 10px;
         padding-bottom: 5px;
         margin: 10px;
@@ -2236,18 +2236,15 @@ input, select {
         grid-template-columns: repeat(2,1fr);
         gap: 8px;
         }
-    /*
-    .contact-info .infomation-card >*:first-child{
-        grid-template-columns: repeat(2,1fr);
-        grid-template-rows: repeat(4,1fr);
-        row-gap: 8px;
-    .info-items {
-        display: flex;
-        flex-direction: column;
-        gap: 1.5rem;
-        }
-    }*/
+    /*  Certification Page*/
+        #certificate-contain {
+        display: block;
+        height: 100vh;  /* Fallback for older browsers */
+        height: 100dvh;
+        margin:5px;
+        padding: 5px;
 
+    }
 
 
     /* Service Page */
