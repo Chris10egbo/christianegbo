@@ -2325,6 +2325,17 @@ input, select {
     }
 
     /* Skills Page */
+    .skill-section{
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        width: 100%;
+        height: 100vh;  /* Fallback for older browsers */
+        height: 100dvh;
+        margin: 5px auto;
+        padding: 5px auto;
+    }
     .skills-title{
         padding-top: 5px;
         padding-bottom: 5px;
@@ -2338,8 +2349,6 @@ input, select {
     }
     .skills-container{
         display: block;
-        height: 100vh;  /* Fallback for older browsers */
-        height: 100dvh;
         margin:5px;
         padding: 5px;
     }
