@@ -2332,11 +2332,12 @@ input, select {
         justify-content: center;
         align-items: center;
         text-align: center;
-        width: 90%;
+        width: 100%;
         height: 200vh;  /* Fallback for older browsers */
         height: 200dvh;
         margin: 10px;
         padding: 10px;
+        flex-grow:1;
 
     }
     .skills-title{
