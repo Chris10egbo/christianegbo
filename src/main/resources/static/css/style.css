@@ -2346,20 +2346,39 @@ input, select {
 
     }
     .skills-container{
-        display: block;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        flex: 1 1 auto;
         height: 100vh;  /* Fallback for older browsers */
         height: 100dvh;
         margin: 5px auto;
         padding: 5px auto;
         overflow: visible;
 
-    }
 
-    .skill-card {
+    }
+    
+    .skill-card{
         width: 90%;
-        height: auto;
-        margin: 5px auto;
-        padding: 5px auto;
+        background: none;
+        border: 1px solid var(--nav-border);
+        border-radius: 10px;
+        overflow: hidden;
+        display: flex;
+        flex-wrap:wrap;
+        flex-grow:1;
+        margin:5px;
+        padding:5px;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.05);
+        transition:
+        transform 0.4s ease,
+        box-shadow 0.4s ease,
+        border-color 0.4s ease;
     }
     .skills-mt-2{
         margin:8px;
