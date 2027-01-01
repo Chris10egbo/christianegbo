@@ -2348,26 +2348,26 @@ input, select {
         font-size: 20px;
         font-weight: bold;
         text-shadow: 2px 2px 4px #000000;
-        flex-grow: 1;
-
     }
+
     .skills-container{
         display: flex;
         flex-direction: column;
         justify-content: center;
         align-items: center;
         flex-grow: 1;
-        margin: 5px auto;
-        padding: 5px auto;
-        overflow: visible;
-
+        margin: 5px;
+        padding: 5px;
+        overflow: scroll;
     }
 
     #about-pics{
-        width:150px;
-        height: 150px;
+        width:120px;
+        height: 120px;
         border-radius: 50%;
         object-fit: cover;
+        margin-top: 0px auto;
+
     }
 
     .skill-card{
