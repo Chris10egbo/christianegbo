@@ -2351,7 +2351,7 @@ input, select {
         height: 100dvh;
         margin: 5px auto;
         padding: 5px auto;
-        overflow: scroll;
+        overflow: visible;
 
     }
 
@@ -2368,15 +2368,15 @@ input, select {
         font-family: inherit;
         font-size: 14px;
     }
-
-    .language {
-        margin: 8px;
-        padding: 8px;
+    .languages-m-2{
+        font-size: 14px;
+        margin: 5px;
+        padding:5px;
     }
 
     .card-items {
-        width: 100px;
-        height: 130px;
+        width: 60px;
+        height: auto;
     }
 
     /* Auth & Customer Forms */
