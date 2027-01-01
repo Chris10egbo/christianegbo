@@ -2192,7 +2192,7 @@ input, select {
     }
 
     /*Contact Page */
-    #contact-container {
+    #contact-contain {
         display: block;
         height: 100vh;  /* Fallback for older browsers */
         height: 100dvh;
