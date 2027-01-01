@@ -2256,26 +2256,6 @@ input, select {
         text-shadow: 2px 2px 4px #000000;
     }
 
-    /* Skills Page */
-    .skills-title{
-        padding-top: 10px;
-        padding-bottom: 5px;
-        margin: 10px;
-        color: #c22b2b;
-        font-family: 'Courier New', Courier, monospace;
-        font-size: 26px;
-        font-weight: bold;
-        text-shadow: 2px 2px 4px #000000;
-
-    }
-    .skills-container{
-        display: block;
-        height: 100vh;  /* Fallback for older browsers */
-        height: 100dvh;
-        margin:5px;
-        padding: 5px;
-    }
-
     /* Service Page */
     .service-header {
         height: 40vh;
@@ -2345,10 +2325,29 @@ input, select {
     }
 
     /* Skills Page */
+    .skills-title{
+        padding-top: 10px;
+        padding-bottom: 5px;
+        margin: 10px;
+        color: #c22b2b;
+        font-family: 'Courier New', Courier, monospace;
+        font-size: 26px;
+        font-weight: bold;
+        text-shadow: 2px 2px 4px #000000;
+
+    }
+    .skills-container{
+        display: block;
+        height: 100vh;  /* Fallback for older browsers */
+        height: 100dvh;
+        margin:5px;
+        padding: 5px;
+    }
+
     .skill-card {
-        width: 92%;
-        margin: 12px auto;
-        padding: 15px;
+        width: 60%;
+        margin: 10px auto;
+        padding: 10px;
     }
 
     .language {
