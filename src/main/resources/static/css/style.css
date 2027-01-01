@@ -2335,12 +2335,12 @@ input, select {
 
     }
     .skills-title{
-        padding-top: 5px;
+        padding-top: 0px;
         padding-bottom: 5px;
         margin: 5px;
         color: #c22b2b;
         font-family: 'Courier New', Courier, monospace;
-        font-size: 26px;
+        font-size: 20px;
         font-weight: bold;
         text-shadow: 2px 2px 4px #000000;
 
@@ -2355,7 +2355,8 @@ input, select {
     }
 
     .skill-card {
-        width: 50%;
+        width: 90%;
+        height: auto;
         margin: 5px auto;
         padding: 5px auto;
     }
