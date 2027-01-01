@@ -2226,6 +2226,17 @@ input, select {
 
 
     }
+    .infomation-card {
+        display: flex;
+        justify-content: center;
+        flex-direction: column;
+        align-items: flex-start;
+        border: 1px solid var(--nav-border);
+        border-radius: 16px;
+        text-decoration: none;
+        flex-grow: 0;
+        width: 200px;
+    }
 
 
     /* Service Page */
