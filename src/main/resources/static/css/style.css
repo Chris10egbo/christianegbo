@@ -2158,7 +2158,8 @@ input, select {
     }
     #about-container{
         display: block;
-        height: 350vh;
+        height: 100vh;  /* Fallback for older browsers */
+        height: 100dvh;
         margin:5px;
         padding: 5px;
     }
@@ -2168,7 +2169,7 @@ input, select {
         align-items: center;
         line-height: 1.0;
         border-radius: 5px;
-        width: 95%;
+        width: 90%;
         border: 1px solid gray;
         margin: 5px auto;
         padding: 5px auto;
