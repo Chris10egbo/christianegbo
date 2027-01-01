@@ -2352,6 +2352,7 @@ input, select {
         flex-direction: column;
         justify-content: center;
         align-items: center;
+        background-color: #72fb2f;
         flex-grow: 1;
         margin: 5px;
         padding: 5px;
