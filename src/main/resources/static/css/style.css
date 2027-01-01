@@ -2112,7 +2112,9 @@ input, select {
 
     .section-flex {
         text-align: center;
-        line-height: 1.2;
+        line-height: 1.0;
+        margin-right: 20px;
+        padding-right: 20px;
 
     }
 
