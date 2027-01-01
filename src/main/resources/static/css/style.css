@@ -2169,12 +2169,10 @@ input, select {
         line-height: 1.0;
         border-radius: 5px;
         width: 95%;
-        background: red;
-        border: 0px solid gray;
+        border: 1px solid gray;
         margin: 5px auto;
         padding: 5px auto;
         height: auto;
-
     }
     .section-heading{
         font-size: 18px;
