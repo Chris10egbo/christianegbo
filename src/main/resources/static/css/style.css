@@ -2211,7 +2211,12 @@ input, select {
         text-shadow: 2px 2px 4px #000000;
 
     }
+    /*
     #contact-main{
+
+    }
+    */
+    .contact-info{
         display: grid;
         grid-template-columns: repeat(3,1fr);
         background-color: red;
